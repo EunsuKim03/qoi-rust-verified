@@ -1,0 +1,15 @@
+[package]
+name = "qoi-rust-verified"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "qoi"
+
+[[bin]]
+name = "qoiconv"
+path = "src/main.rs"
+
+[dependencies]
+png = "0.18.1"
